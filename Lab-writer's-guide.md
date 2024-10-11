@@ -11,4 +11,6 @@ For local testing, you can install mkdocs on your computer and view the pages lo
 * At the root of the app-camp repo, run `mkdocs serve`
 * Navigate to http://localhost:8000 to view the instructions; the browser will refresh automatically when you save your file
 
+If you want to serve to an external IP address on port 80 instead of just localhost:8080, use this command. This is handy for viewing the site on a 2nd machine while you are editing.
 
+python -m mkdocs serve --dev-addr=xxx.xxx.xxx.xxx:80
