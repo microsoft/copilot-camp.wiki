@@ -5,7 +5,7 @@
 
 ## Editing the lab instructions
 
-Copilot Camp uses MkDocs to generate a static web site that contains the labs and other instructions. The labs themselves are written in [MkDocs Markdown](https://www.markdownguide.org/tools/mkdocs/). Whatever markdown files are in the **docs** folder in the **main** branch will be compiled by github and posted at https://microsoft.github.io/app-camp/.
+Copilot Camp uses MkDocs to generate a static web site that contains the labs and other instructions. The labs themselves are written in [MkDocs Markdown](https://www.markdownguide.org/tools/mkdocs/). Whatever markdown files are in the **docs** folder in the **main** branch will be compiled by github and posted at https://microsoft.github.io/copilot-camp/.
 
 Lab editors should fork the copilot-camp repo. When your edits are complete, submit a pull request to the **main** branch.
 
