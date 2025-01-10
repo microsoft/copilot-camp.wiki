@@ -1,6 +1,6 @@
 ## Formatting your lab
 
- * [Format instructions](https://microsoft.github.io/copilot-camp/pages/internal/labFormat/)
+ * Format instructions: ([Markdown](https://github.com/microsoft/copilot-camp/blob/main/docs/pages/internal/labFormat.md)), ([rendered page](https://microsoft.github.io/copilot-camp/pages/internal/labFormat/))
  * [Web controls](https://microsoft.github.io/copilot-camp/pages/test/)
 
 ## Editing the lab instructions
