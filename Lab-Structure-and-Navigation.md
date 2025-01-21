@@ -71,3 +71,4 @@ Telemetry links and step completion controls should also be updated when labs ar
 
    * Update "Next" buttons to allow for alternatives. This likely means adding web controls for each button rather than automatically generating the button at the end of each lab because there's no way to know which one is next.
    * Update E path with new structure
+   * Set up a staging site (or site/repo for each path) for testing and review
