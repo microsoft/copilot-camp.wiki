@@ -22,4 +22,44 @@ The following scenarios need to be addressed to provide for parallel paths and a
 
 ### Related paths and Multiple languages
 
-An example of this would be a set of 
+In some cases, several paths may be related, such as building low-code agents with the agent builder vs. SharePoint vs. Copilot Studio. Each of these is still a distinct path and, while the names and prefixes may be similar to make that clear, each such path should have its own top-level navigation and /src folder.
+
+This includes multiple languages. For example, if there are "Build" paths (custom engine agents) in TypeScript and in .NET, each should have its own name, prefix, and /src folder.
+
+### Alternative labs
+
+In some cases there will be alternative labs within a path. An example of this is planned in the Extend ("E") path, where there are 3 ways to do authentication (OAuth with manual setup, OAuth with Teams Toolkit setup, and SSO). In this case a the alternatives should share a lab number to make the sequence clear, along with a lower-case letter for each alternative such as:
+
+   * E6a - Entra ID SSO
+   * E6b - OAuth with Teams Toolkit and Entra ID
+   * E6c - OAuth with manual setup (the original E6 lab is renamed)
+
+When there are alternative next steps, the normal "Next" button is replaced with an explanation of the choice and a button for each one. (NOTE: This will require updating the "Next" button code which currently assumes a single sequence of labs)
+
+### Bonus (optional) labs
+
+In some cases there are optional labs that can be skipped. These are referred to as "bonus" labs because you don't have to do them, but if you do it's a bonus. Bonus labs should be numbered with the normal sequence numbers, but clearly marked as optional with an explanation and "Next" button at the top of the optional lab.
+In the case of the Extend path, the "bonus" lab EB would become Lab E5 since it builds on lab E4.
+
+The resulting Extend path then looks like this:
+
+   * E0 - Setup
+   * E1 - First declarative agent
+   * E2 - Build an API
+   * E3 - Add a declarative agent and API plugin
+   * E4 - Enhance the API and plugin
+   * E5 - Add adaptive cards
+   * E6 - (optional) - Add a Graph connector (formerly lab EB)
+   * E7a - Add authentication with Entra ID SSO
+   * E7b - Add authentication with OAuth and Teams Toolkit
+   * E7c - Add authentication manually with OAuth
+
+## Renaming and broken links
+
+We should make every effort not to break links to the first lab in a path, since these are most likely to be linked to. However due to the dynamic nature of Copilot, it may not be possible to avoid renaming labs within a path.
+
+Telemetry links and step completion controls should also be updated when labs are renamed.
+
+## TO DO LIST
+
+   * Update "Next" buttons to allow for alternatives. This likely means adding web controls for each button rather than automatically generating the button at the end of each lab because there's no way to know which one is next.
