@@ -46,7 +46,7 @@ When there are alternative next steps, the normal "Next" button is replaced with
 ### Bonus (optional) labs
 
 In some cases there are optional labs that can be skipped. These are referred to as "bonus" labs because you don't have to do them, but if you do it's a bonus. Bonus labs should be numbered with the normal sequence numbers, but clearly marked as optional with an explanation and "Next" button at the top of the optional lab.
-In the case of the Extend path, the "bonus" lab EB would become Lab E5 since it builds on lab E4.
+In the case of the Extend path, the "bonus" lab EB would become Lab E6 since, though it builds on lab E4, it is logical to include it after Adaptive cards (E5) due to the logical sequence of adding adaptive cards after creating the agent. In any case students would always be able to follow the sequence numbers in order and find success.
 
 The resulting Extend path then looks like this:
 
