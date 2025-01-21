@@ -17,9 +17,9 @@ Copilot Camp "paths" are similar to paths in a real camp, in that they are seque
 
 ## Editing the navigation
 
-    * Labs and paths are part of the mkdocs global navigation. To edit this, modify the **/mkdocs.yml** file
-    * Exercises are H2 tags within a lab file
-    * Steps are H3 tags within a lab file, and end with a &lt;cc-end-step&gt; control [as explained here](https://microsoft.github.io/copilot-camp/pages/test/)
+   * Labs and paths are part of the mkdocs global navigation. To edit this, modify the **/mkdocs.yml** file
+   * Exercises are H2 tags within a lab file
+   * Steps are H3 tags within a lab file, and end with a &lt;cc-end-step&gt; control [as explained here](https://microsoft.github.io/copilot-camp/pages/test/)
 
 ## Branching and alternatives
 
