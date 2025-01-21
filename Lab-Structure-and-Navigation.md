@@ -1,5 +1,3 @@
-# Lab Structure and Navigation
-
 As the Copilot development scenarios have become more numerous and varied, it has become necessary to add more lab "paths" and variations. This page is a guide to how we structure the labs and navigation in light of these variations.
 
 ## Paths, labs, exercises, and steps
@@ -9,12 +7,19 @@ Copilot Camp "paths" are similar to paths in a real camp, in that they are seque
    * Labs are a logical set of exercises, and the solution should be in a known, working state at the completion of each lab.
        * each lab builds on the knowledge provided in the previous labs
        * each lab may also build on the solution from the previous lab, such as adding new features to the code from the previous lab
+       * each lab is a single page in the **/docs/pages/&lt;path&gt;** folder
 
      Where applicable, a solution folder should be provided with the code at the end of each exercise. These files are found under /src/&lt;path-name&gt;/&lt;lab-name&gt;. In general, labs should be short enough for an average student to complete within 20-30 minutes.
 
    * Exercises are a logical set of steps related to accomplishing a particular goal, such as developing a web service or updating app package files
 
    * Steps are short enough to allow reporting of progress or an issue. For example, if the student will update 3 parts of an app package, there should be 3 steps so you can easily communicate something like, "I think you skipped Exercise 2 Step 4".
+
+## Editing the navigation
+
+    * Labs and paths are part of the mkdocs global navigation. To edit this, modify the **/mkdocs.yml** file
+    * Exercises are H2 tags within a lab file
+    * Steps are H3 tags within a lab file, and end with a &lt;cc-end-step&gt; control [as explained here](https://microsoft.github.io/copilot-camp/pages/test/)
 
 ## Branching and alternatives
 
@@ -28,7 +33,7 @@ This includes multiple languages. For example, if there are "Build" paths (custo
 
 ### Alternative labs
 
-In some cases there will be alternative labs within a path. An example of this is planned in the Extend ("E") path, where there are 3 ways to do authentication (OAuth with manual setup, OAuth with Teams Toolkit setup, and SSO). In this case a the alternatives should share a lab number to make the sequence clear, along with a lower-case letter for each alternative such as:
+In some cases there will be alternative labs within a path. An example of this is planned in the Extend ("E") path, where there are 3 ways to do authentication (OAuth with manual setup, OAuth with Teams Toolkit setup, and SSO). In this case the alternatives should share a lab number to make the sequence clear, along with a lower-case letter for each alternative such as:
 
    * E6a - Entra ID SSO
    * E6b - OAuth with Teams Toolkit and Entra ID
@@ -63,3 +68,4 @@ Telemetry links and step completion controls should also be updated when labs ar
 ## TO DO LIST
 
    * Update "Next" buttons to allow for alternatives. This likely means adding web controls for each button rather than automatically generating the button at the end of each lab because there's no way to know which one is next.
+   * Update E path with new structure
