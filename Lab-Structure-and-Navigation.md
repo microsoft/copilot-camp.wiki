@@ -31,6 +31,8 @@ In some cases, several paths may be related, such as building low-code agents wi
 
 This includes multiple languages. For example, if there are "Build" paths (custom engine agents) in TypeScript and in .NET, each should have its own name, prefix, and /src folder.
 
+If the same content is needed in more than one path or lab, such as conceptual details that is the same for multiple languages, use include files so there is only one copy. 
+
 ### Alternative labs
 
 In some cases there will be alternative labs within a path. An example of this is planned in the Extend ("E") path, where there are 3 ways to do authentication (OAuth with manual setup, OAuth with Teams Toolkit setup, and SSO). In this case the alternatives should share a lab number to make the sequence clear, along with a lower-case letter for each alternative such as:
