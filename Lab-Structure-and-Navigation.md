@@ -9,7 +9,7 @@ Copilot Camp "paths" are similar to paths in a real camp, in that they are seque
        * each lab may also build on the solution from the previous lab, such as adding new features to the code from the previous lab
        * each lab is a single page in the **/docs/pages/&lt;path&gt;** folder
 
-     Where applicable, a solution folder should be provided with the code at the end of each exercise. These files are found under /src/&lt;path-name&gt;/&lt;lab-name&gt;. In general, labs should be short enough for an average student to complete within 20-30 minutes.
+     Where applicable, a solution folder should be provided with the code at the end of each lab. These files are found under /src/&lt;path-name&gt;/&lt;lab-name&gt;. In general, labs should be short enough for an average student to complete within 20-30 minutes.
 
    * Exercises are a logical set of steps related to accomplishing a particular goal, such as developing a web service or updating app package files
 
