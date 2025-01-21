@@ -31,7 +31,7 @@ In some cases, several paths may be related, such as building low-code agents wi
 
 This includes multiple languages. For example, if there are "Build" paths (custom engine agents) in TypeScript and in .NET, each should have its own name, prefix, and /src folder.
 
-If the same content is needed in more than one path or lab, such as conceptual details that is the same for multiple languages, use include files so there is only one copy. 
+If the same content is needed in more than one path or lab, such as conceptual details that are the same for multiple languages, use include files so there is only one copy. 
 
 ### Alternative labs
 
