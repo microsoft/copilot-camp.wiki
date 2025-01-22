@@ -56,10 +56,10 @@ The resulting Extend path then looks like this:
    * E3 - Add a declarative agent and API plugin
    * E4 - Enhance the API and plugin
    * E5 - Add adaptive cards
-   * E6 - (optional) - Add a Graph connector (formerly lab EB)
-   * E7a - Add authentication with Entra ID SSO
-   * E7b - Add authentication with OAuth and Teams Toolkit
-   * E7c - Add authentication manually with OAuth
+   * E6a - Add authentication with Entra ID SSO
+   * E6b - Add authentication with OAuth and Teams Toolkit
+   * E6c - Add authentication manually with OAuth
+   * E7 - (optional) - Add a Graph connector (formerly lab EB)
 
 ## Renaming and broken links
 
